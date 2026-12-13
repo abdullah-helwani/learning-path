@@ -259,10 +259,10 @@ git branch -a
 ```bash
 git switch main && git pull
 git switch -c log/week-01
-cp progress/weekly-log-template.md progress/week-01.md
-# edit progress/week-01.md in VS Code and fill it in
-git add progress/week-01.md
-git commit -m "docs: add week 1 learning log"
+# progress/week-01.md and week-02.md already exist with your daily plan;
+# fill in "What I did" in VS Code (you may have done this already)
+git add progress/week-01.md progress/week-02.md
+git commit -m "docs: add week 1 and 2 learning logs"
 git push -u origin log/week-01
 ```
 Then open the PR on GitHub, read the diff, and merge it. Afterwards:

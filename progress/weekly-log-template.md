@@ -1,6 +1,20 @@
-# Week XX: YYYY-MM-DD → YYYY-MM-DD
+# Week NN: DD Mon YYYY → DD Mon YYYY
 
-**Phase:** P? (name) · **Hours studied:** __ / 30
+**Phase:** P? (name) · **Roadmap week:** __ (topic) · **Hours studied:** __ / 14
+
+> Sessions are every day 4:00–6:00 PM ([study schedule](../docs/10-study-schedule.md)). Write the plan on Friday, tick each day as you go.
+
+## 🗓️ Daily sessions
+
+| Day | Slot | Plan | Done |
+|---|---|---|---|
+| Sun | Learn | | ☐ |
+| Mon | DSA + Learn | DSA: | ☐ |
+| Tue | Build | | ☐ |
+| Wed | DSA + Learn | DSA: | ☐ |
+| Thu | Build | | ☐ |
+| Fri | Read + Review | Read: · Review: log, checklist, tracker, next week's plan | ☐ |
+| Sat | DSA + Build | DSA: | ☐ |
 
 ## 🎯 Goals for this week (from the roadmap)
 - [ ] ...
@@ -12,6 +26,7 @@
 - **Built:** (commits, PRs, features; add links)
 - **DSA:** __ problems solved this week (total: __). Patterns practised:
 - **Reading:** (book + chapters)
+- **Skills ticked in [06-skills-checklist.md](../docs/06-skills-checklist.md):**
 
 ## 💡 Key things I learned (in my own words)
 1.
@@ -25,7 +40,7 @@
 - LinkedIn / blog post: (link)
 - Open-source activity: (link)
 
-## 💼 Job search (from week 24)
+## 💼 Job search (from schedule week 41)
 - Applications sent: __ · Replies: __ · Interviews: __
 - Networking conversations:
 

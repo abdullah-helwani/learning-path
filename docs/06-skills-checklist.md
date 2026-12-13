@@ -1,6 +1,6 @@
 # 06 — Skills Checklist
 
-> Tick a box only when you can **do it without a tutorial** or **explain it to someone else**. Update this file through a **pull request** every Sunday. It's good Git practice, and the history shows your progress.
+> Tick a box only when you can **do it without a tutorial** or **explain it to someone else**. Update this file through a **pull request** in your Friday weekly review. It's good Git practice, and the history shows your progress. The [progress tracker](../progress/README.md#phase-overview) lists which sections belong to each phase.
 >
 > Legend: 🟢 required for a junior AI engineer job · 🟡 strongly recommended · 🔵 bonus / later
 

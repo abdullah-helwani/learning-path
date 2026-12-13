@@ -42,11 +42,14 @@ Aim to become a **Full-Stack AI Engineer** (also called *Applied AI Engineer* or
 | 07 | [Git & GitHub guide](docs/07-git-github-guide.md) | Learn Git properly, with exercises **using this repo** |
 | 08 | [Tools & setup](docs/08-tools-and-setup.md) | What to install and when, plus a standard Python project and CI template |
 | 09 | [Job search strategy](docs/09-job-search-strategy.md) | CV, GitHub, LinkedIn, where to apply, referrals, networking, negotiation |
-| — | [progress/](progress/) | Your weekly logs (template included) |
+| 10 | [**Study schedule**](docs/10-study-schedule.md) | ⭐ Your part-time calendar: daily 4–6 PM, 14 h/week, 14 Dec 2026 → 26 Aug 2028, with every week dated and Phase 0 planned day by day |
+| — | [**progress/**](progress/README.md) | Progress tracker: phase status and exit tests, a row for every week, and your weekly logs |
 
 ---
 
 ## 🚀 Your first week: start today
+
+> **Your schedule:** you're following the part-time version, every day 4:00–6:00 PM from Monday 14 Dec 2026. Use the day-by-day plan in [docs/10-study-schedule.md](docs/10-study-schedule.md#4-phase-0-day-by-day-14-dec-2026--2-jan-2027) and tick it off in [progress/week-01.md](progress/week-01.md). The list below is the general version.
 
 1. **Day 1:** Set up your machine using [08-tools-and-setup.md](docs/08-tools-and-setup.md) (Git, VS Code, a terminal, and WSL2 if you're on Windows).
 2. **Day 1–3:** Watch the [MIT Missing Semester](https://missing.csail.mit.edu/) shell lectures and play [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) levels 0–10.
